@@ -1,0 +1,10 @@
+{
+  "name": "Remix SpectraLab GSTR1",
+  "description": "Plateforme interactive d\u0027analyse spectrale FFT, synthèse de Fourier, repliement de Shannon et filtrage passe-bas avec générateur Python Streamlit et fonctionnement hors-ligne.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
